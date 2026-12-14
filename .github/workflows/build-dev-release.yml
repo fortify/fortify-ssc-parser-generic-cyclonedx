@@ -17,10 +17,10 @@ jobs:
       pull-requests: write
     steps:
       - name: Check-out source code
-        uses: fortify/shared-github/actions/3rdparty/actions/checkout/v6@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/3rdparty/actions/checkout/v6@90fe3e2f613a5ed8f030e5ab117ba58ce847e133
 
       - name: Set up Java
-        uses: fortify/shared-github/actions/3rdparty/actions/setup-java/v5@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/3rdparty/actions/setup-java/v5@90fe3e2f613a5ed8f030e5ab117ba58ce847e133
         with:
           distribution: temurin
           java-version: '17'
@@ -47,13 +47,13 @@ jobs:
 
       - name: Publish build artifacts
         if: env.DO_BUILD
-        uses: fortify/shared-github/actions/3rdparty/actions/upload-artifact/v7@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/3rdparty/actions/upload-artifact/v7@90fe3e2f613a5ed8f030e5ab117ba58ce847e133
         with:
           name: build_artifacts
           path: ${{ env.DIST_DIR }}
 
       - name: Update development release tag
-        uses: fortify/shared-github/actions/fortify/update-tag@5ad1afec0f56a21b03f0887eea35505cb6a66554
+        uses: fortify/shared-github/actions/fortify/update-tag@90fe3e2f613a5ed8f030e5ab117ba58ce847e133
         if: env.DO_RELEASE
         with:
           tag_name: ${{ env.RELEASE_TAG }}
