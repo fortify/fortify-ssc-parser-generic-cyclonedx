@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.2](https://github.com/fortify/fortify-ssc-parser-generic-cyclonedx/compare/v1.3.1...v1.3.2) (2026-12-14)
+
+
+### Bug Fixes
+
+* Fix `NullPointerException` on ratings without severity, like EPSS ([c36d0a5](https://github.com/fortify/fortify-ssc-parser-generic-cyclonedx/commit/c36d0a50b389361157c7db8ebcfd19ed9c338565))
+* Upgrade dependency versions ([b3640d2](https://github.com/fortify/fortify-ssc-parser-generic-cyclonedx/commit/b3640d27877bc60de1d2f1a3767f187ece4ea2cd))
+
 ## [1.3.1](https://github.com/fortify/fortify-ssc-parser-generic-cyclonedx/compare/v1.3.0...v1.3.1) (2026-03-17)
 
 
